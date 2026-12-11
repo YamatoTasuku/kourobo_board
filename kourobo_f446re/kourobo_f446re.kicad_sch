@@ -874,6 +874,89 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "NUCLEO-F446RE:NUCLEO-F446RE"
 			(pin_names
 				(offset 1.016)
@@ -3501,6 +3584,14 @@
 		(at 196.85 44.45)
 		(uuid "6b29e73a-4083-4778-95a3-19bdf2d733dc")
 	)
+	(no_connect
+		(at 68.58 190.5)
+		(uuid "ebec804f-d6db-4170-bb6a-38100d18ff0e")
+	)
+	(no_connect
+		(at 133.35 45.72)
+		(uuid "fd3f68f8-3f29-432a-b17f-8e2e3d3ba7d6")
+	)
 	(wire
 		(pts
 			(xy 198.12 48.26) (xy 200.66 48.26)
@@ -3707,6 +3798,28 @@
 			)
 		)
 	)
+	(global_label "Dir3"
+		(shape input)
+		(at 33.02 172.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1bf3af54-46b0-440c-9624-853243b875eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.1643 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "sbus_rx"
 		(shape input)
 		(at 170.18 128.27 0)
@@ -3747,28 +3860,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Dir3"
-		(shape input)
-		(at 33.02 91.44 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "230bb29e-98e3-4467-9ac0-e530baa575e0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.1643 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -3839,28 +3930,6 @@
 			)
 		)
 	)
-	(global_label "Dir4"
-		(shape input)
-		(at 227.33 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3a95ded6-1b95-4ecf-bfe4-0b933a4efe33")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.1857 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CAN_H"
 		(shape input)
 		(at 227.33 54.61 0)
@@ -3896,28 +3965,6 @@
 		(uuid "3eb59b7a-c49d-4b7e-8c87-db47c0b25f83")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 23.3825 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Dir5"
-		(shape input)
-		(at 33.02 96.52 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "459f50ec-26b6-4f04-8d41-cc13280b6dee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.1643 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3971,50 +4018,6 @@
 			)
 		)
 	)
-	(global_label "Dir5"
-		(shape input)
-		(at 246.38 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "628fddcd-f983-4063-b939-db84b3ed1a06")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 253.2357 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Dir4"
-		(shape input)
-		(at 33.02 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6fdffa9b-8fa7-4be9-a08c-c143e25c6d37")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.1643 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "PWM5"
 		(shape input)
 		(at 246.38 71.12 0)
@@ -4028,28 +4031,6 @@
 		(uuid "70ed8dfc-f2e0-43c9-b166-57b726c7f216")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254.7475 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Dir1"
-		(shape input)
-		(at 170.18 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "71b07f22-f695-4fd9-8524-f068a7e7d7a5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.0357 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4121,6 +4102,50 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Dir2"
+		(shape input)
+		(at 189.23 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8132cce0-811f-4cf7-aa41-3b16cc8096b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.0857 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Dir5"
+		(shape input)
+		(at 33.02 177.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8523a489-ed2b-41ef-8694-01724edb20c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.1643 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -4235,6 +4260,28 @@
 			)
 		)
 	)
+	(global_label "Dir3"
+		(shape input)
+		(at 208.28 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c5f51f2-0c10-46d8-8382-79ea1168359d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.1357 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "limit2"
 		(shape input)
 		(at 33.02 81.28 180)
@@ -4323,28 +4370,6 @@
 			)
 		)
 	)
-	(global_label "Dir2"
-		(shape input)
-		(at 189.23 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a77e1fb5-cee4-4797-94bf-3396b19c6d17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.0857 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Enc1_A"
 		(shape input)
 		(at 170.18 92.71 0)
@@ -4358,6 +4383,28 @@
 		(uuid "acf3ba06-272c-4723-8c06-d0559c316482")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 179.8175 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Dir4"
+		(shape input)
+		(at 227.33 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b78df42d-ccec-4e40-811b-37f20c2c9637")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.1857 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4521,28 +4568,6 @@
 			)
 		)
 	)
-	(global_label "Dir3"
-		(shape input)
-		(at 208.28 73.66 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d30b090f-0392-430d-85e0-a24877e21913")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.1357 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "limit1"
 		(shape input)
 		(at 176.53 106.68 0)
@@ -4556,6 +4581,28 @@
 		(uuid "d38cfbf0-34ab-4def-a523-0691ede4aaf0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 185.0185 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Dir1"
+		(shape input)
+		(at 170.18 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e45ecd28-69a8-4757-9683-8c050b9c998d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.0357 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4653,6 +4700,28 @@
 			)
 		)
 	)
+	(global_label "Dir5"
+		(shape input)
+		(at 246.38 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9dd0be2-33df-4706-acc6-1b03eebff349")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 253.2357 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CAN_L"
 		(shape input)
 		(at 203.2 48.26 0)
@@ -4693,6 +4762,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Dir4"
+		(shape input)
+		(at 33.02 175.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe6bdb6c-c56c-48c6-97da-439ddade27d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.1643 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -4759,6 +4850,73 @@
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f519ee1-db25-41c4-bafe-c8a23e6e81cf")
+		(property "Reference" "#PWR02"
+			(at 214.63 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 212.09 73.6599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "617bd9ec-5faf-4b3f-a581-67903013e181")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -5926,6 +6084,134 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 242.57 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d123c00-5e41-4b98-9209-aefeea42b303")
+		(property "Reference" "H1"
+			(at 245.11 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 245.11 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 242.57 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 242.57 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 242.57 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ea726f4-0c6f-49c7-92b9-e1e876ab11ba")
+		(property "Reference" "H4"
+			(at 245.11 105.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 245.11 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 242.57 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 242.57 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 203.2 92.71 180)
 		(unit 1)
@@ -6613,73 +6899,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 208.28 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "26e6572b-036a-4fb6-b3cb-b09d9a37e9d6")
-		(property "Reference" "#PWR03"
-			(at 214.63 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 212.09 68.5799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3678e854-a0d4-4313-a83c-ccd87d304204")
-		)
-		(instances
-			(project "kourobo_f446re"
-				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 205.74 110.49 270)
 		(unit 1)
@@ -6813,6 +7032,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 170.18 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a4b10c6-2753-4e5f-ada9-0512ee743b42")
+		(property "Reference" "#PWR024"
+			(at 176.53 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 173.99 73.6599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "be0abde2-3401-440d-ba0b-b77c727019ee")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 173.99 110.49 90)
 		(unit 1)
@@ -6875,6 +7161,73 @@
 			(project ""
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 106.68 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36ea478a-9394-4b74-b9bf-eaf1aa0fa47f")
+		(property "Reference" "#PWR05"
+			(at 85.09 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 82.55 106.6799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 78.74 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "015209c5-f77a-4cc2-94ff-9f16d26f9950")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -7357,73 +7710,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 170.18 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "50c1254a-a276-461a-a264-017e6ce30265")
-		(property "Reference" "#PWR01"
-			(at 176.53 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 173.99 68.5799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d844aa80-166f-4b1c-aebc-e2c32a0fdeda")
-		)
-		(instances
-			(project ""
-				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 193.04 113.03 180)
 		(unit 1)
@@ -7486,73 +7772,6 @@
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 189.23 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "55b84a9f-33ac-40df-af43-1991b3c74889")
-		(property "Reference" "#PWR02"
-			(at 195.58 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 193.04 68.5799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c14543fd-d663-41d7-acc3-c61e0e2a8537")
-		)
-		(instances
-			(project "kourobo_f446re"
-				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -7626,17 +7845,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 227.33 68.58 90)
+		(lib_id "Mechanical:MountingHole")
+		(at 242.57 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "65bfb22e-b4b2-4263-9eb8-567e604664c1")
-		(property "Reference" "#PWR04"
-			(at 233.68 68.58 0)
+		(uuid "60217ec4-8548-4a19-9667-94bd0742ce68")
+		(property "Reference" "H3"
+			(at 245.11 99.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 245.11 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 242.57 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7644,17 +7881,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 231.14 68.5799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 68.58 0)
+		(property "Datasheet" "~"
+			(at 242.57 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7662,31 +7890,19 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 227.33 68.58 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 242.57 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "14ee72cf-e148-49e9-9fca-ef74da07e9cf")
 		)
 		(instances
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR04")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -8242,73 +8458,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 246.38 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6faae689-17dd-4439-b2bd-2e0fb1557fc2")
-		(property "Reference" "#PWR05"
-			(at 252.73 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 250.19 68.5799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 246.38 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e5d7f1db-dec8-4137-a249-36282772ad9f")
-		)
-		(instances
-			(project "kourobo_f446re"
-				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 222.25 40.64 180)
 		(unit 1)
@@ -8390,7 +8539,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "781679ae-bba7-4b09-a7b3-6131f6b11132")
 		(property "Reference" "J1"
 			(at 165.1 62.23 0)
@@ -8448,73 +8596,6 @@
 			(project ""
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 133.35 151.13 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7decac06-4ed5-49cf-b55a-2e3d44d3f0a3")
-		(property "Reference" "#PWR028"
-			(at 139.7 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 137.16 151.1299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 133.35 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c1e151a1-97e2-4e5c-afc4-b9f66f1053fc")
-		)
-		(instances
-			(project "kourobo_f446re"
-				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
-					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8582,6 +8663,73 @@
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4147709-7d51-4bd9-bcff-eb28e5646f2d")
+		(property "Reference" "#PWR04"
+			(at 252.73 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 73.6599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9d3a36e5-f27a-4e55-90f8-d40f4476cd14")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -8720,6 +8868,73 @@
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aae30f89-7f65-4941-95c8-9247a3be514f")
+		(property "Reference" "#PWR01"
+			(at 195.58 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 73.6599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1d9d860a-45ec-4e54-b7f8-8160d66a7ae1")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -9488,6 +9703,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 242.57 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccf3c66f-ec47-4457-a266-3163782c4014")
+		(property "Reference" "H2"
+			(at 245.11 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 245.11 95.2499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 242.57 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.57 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 242.57 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 165.1 128.27 180)
 		(unit 1)
@@ -9553,6 +9832,73 @@
 			(project "kourobo_f446re"
 				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 227.33 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf8a6f45-bc04-4eef-8ebc-c54a79764015")
+		(property "Reference" "#PWR03"
+			(at 233.68 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 73.6599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a28f8602-8131-40ba-998c-491bd2bc2353")
+		)
+		(instances
+			(project "kourobo_f446re"
+				(path "/3d20b0e3-6ab5-4392-b5ea-6407fce0184f"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)

@@ -186,6 +186,7 @@
 		(property "Reference" "J10"
 			(at 1.25 -3.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "80191f15-8c44-4cf8-bb81-18964d0b430c")
 			(effects
 				(font
@@ -1385,6 +1386,7 @@
 		(property "Reference" "J9"
 			(at 1.25 -3.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "278b86c8-def6-4b48-86eb-24a8a84fd501")
 			(effects
 				(font
@@ -2058,6 +2060,7 @@
 		(property "Reference" "R3"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b04546a8-41c4-4cb3-ac85-03aafb926848")
 			(effects
 				(font
@@ -2356,6 +2359,7 @@
 		(property "Reference" "J12"
 			(at 3.75 -3.51 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ec44f4a5-f7ae-4134-9495-3a8768cd3328")
 			(effects
 				(font
@@ -2930,8 +2934,9 @@
 		(descr "JST XH series connector, S3B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST XH horizontal")
 		(property "Reference" "J5"
-			(at 2.5 -3.51 90)
+			(at 2.5 3.2 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a34f4582-4a56-4109-9881-764390cb708a")
 			(effects
 				(font
@@ -3556,6 +3561,7 @@
 		(property "Reference" "J11"
 			(at 2.5 -3.51 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0977eb9c-bf97-4595-9722-d62c8f4cf7e0")
 			(effects
 				(font
@@ -7583,6 +7589,7 @@
 		(property "Reference" "J8"
 			(at 3.75 -3.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ba141049-37ea-418a-8de7-c0763dc80578")
 			(effects
 				(font
@@ -8159,6 +8166,7 @@
 		(property "Reference" "J13"
 			(at 3.75 -3.51 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c24aeed6-aceb-45d4-a86b-9f4d78693e7c")
 			(effects
 				(font
@@ -8735,6 +8743,7 @@
 		(property "Reference" "J7"
 			(at 3.75 -3.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c0608d4b-381c-4963-9531-d74ad0485153")
 			(effects
 				(font
@@ -9311,6 +9320,7 @@
 		(property "Reference" "J6"
 			(at 3.75 -3.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "bf4e1618-a02e-4557-b32d-084b85d4a18a")
 			(effects
 				(font
@@ -10940,6 +10950,246 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "49552b60-5469-4ed1-890d-c79a62049d41")
+	)
+	(gr_text "D"
+		(at 205.675 109.8 90)
+		(layer "F.SilkS")
+		(uuid "027c18bb-5208-45c7-ab41-6860a5d95ea7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "L\n"
+		(at 149.7 127.55 0)
+		(layer "F.SilkS")
+		(uuid "035ef4f0-3a1f-417e-b427-a515e8fa120d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 130.175 95.95 270)
+		(layer "F.SilkS")
+		(uuid "09ddc1f9-da8e-490d-ba21-9fe4a2b5ed4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "P\n"
+		(at 205.625 124.225 90)
+		(layer "F.SilkS")
+		(uuid "267fdca0-03aa-452e-997c-f7750ef7e670")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 130.125 126.125 270)
+		(layer "F.SilkS")
+		(uuid "52ed88b7-88e4-41aa-a14e-08d44021f237")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "H"
+		(at 152.4 127.45 0)
+		(layer "F.SilkS")
+		(uuid "534d5600-d251-4df5-8483-79145c8fabfb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "P\n"
+		(at 205.55 76.775 90)
+		(layer "F.SilkS")
+		(uuid "594cd52b-b5a8-4d4d-a443-bafa9cc0bafe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D"
+		(at 205.525 74.025 90)
+		(layer "F.SilkS")
+		(uuid "62855bae-ab5d-4dde-b29f-4d794e923cf4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "P\n"
+		(at 205.75 112.525 90)
+		(layer "F.SilkS")
+		(uuid "706ff053-a3db-401f-8928-759bb2dfd011")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "P\n"
+		(at 205.65 88.725 90)
+		(layer "F.SilkS")
+		(uuid "76018b3d-5863-4d91-8619-75f739361240")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "P\n"
+		(at 205.65 100.7 90)
+		(layer "F.SilkS")
+		(uuid "7bcca02b-39df-4e34-baf6-ec7c32d8519e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D"
+		(at 205.275 85.85 90)
+		(layer "F.SilkS")
+		(uuid "a29212bc-c4a1-4733-b0ab-dec2853b9086")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A"
+		(at 130.575 120.85 270)
+		(layer "F.SilkS")
+		(uuid "adbc294c-a565-4b51-a0bc-bcbb967cd2cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D"
+		(at 205.425 98 90)
+		(layer "F.SilkS")
+		(uuid "b495051d-0dbb-4054-a4b6-e54c2b62510d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A"
+		(at 130.425 91.075 270)
+		(layer "F.SilkS")
+		(uuid "ce7c248c-56ba-4204-80dd-5820289dc3f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D"
+		(at 205.575 121.825 90)
+		(layer "F.SilkS")
+		(uuid "d28f44ad-2ac6-42cd-ae91-619039ccbbb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 130.325 111.05 270)
+		(layer "F.SilkS")
+		(uuid "d31ec145-dfa0-4b9a-9884-9d2db75646c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "L\n"
+		(at 164.5 127.7 0)
+		(layer "F.SilkS")
+		(uuid "dbe548b0-3d34-437b-94d7-04b7c6ff8cdf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "H"
+		(at 167 127.7 0)
+		(layer "F.SilkS")
+		(uuid "f322cdd8-925f-4804-b2f1-4460c47d420f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A"
+		(at 130.65 105.9 270)
+		(layer "F.SilkS")
+		(uuid "f754c060-e1de-4baf-a3c7-4340dc60d8e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 205.5 73.5)
